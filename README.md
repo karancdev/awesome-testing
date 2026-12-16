@@ -183,6 +183,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 - [progon](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
 
 ### Test Report Diagnostics
+- [BugSnap](https://github.com/karancdev/bugsnap) - Open source (MIT) 20 KB bug report widget that triggers on UI crashes, dead clicks, or failed APIs, auto-masks sensitive fields, and exports AI-ready Markdown.
 - [coverage](https://github.com/xseman/coverage) - GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
 - [flaky-quarantine](https://github.com/nathaniel-bishop/flaky-quarantine) - Open-source (MIT) GitHub Action and CLI that finds flaky tests from JUnit XML reports and quarantines them, keeping its state on a Git branch instead of a server.
 - [junit-collision-check](https://github.com/sunxiuguo/junit-collision-check) - Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
